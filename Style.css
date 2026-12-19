@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #2d2f31;
+}
+
+
+
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 35px;
+    gap: 20px;
+    box-shadow: 0 2px 5px #ddd;
+}
+
+.logo {
+    color: #5624d0;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.navbar input {
+    padding: 14px;
+    border-radius: 25px;
+    border: 1px solid #333;
+}
+
+button {
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.login {
+    background: white;
+    border: 1px solid #333;
+}
+
+.signup {
+    background: #2d2f31;
+    color: white;
+    border: none;
+}
+
+
+
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+
+
+
+.banner {
+    min-height: 300px;
+    background-image: url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1400");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+}
+
+.banner-content {
+    background: white;
+    padding: 30px;
+    max-width: 450px;
+    box-shadow: 0 2px 10px #777;
+}
+
+.banner h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.banner button {
+    background: #5624d0;
+    color: white;
+    border: none;
+}
+
+
+
+.courses {
+    padding: 40px;
+}
+
+.courses h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.courses > p {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.course-card {
+    border: 1px solid #ddd;
+    padding-bottom: 15px;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    box-shadow: 0 5px 15px #ccc;
+    transform: translateY(-5px);
+}
+
+.course-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.course-card h3 {
+    font-size: 16px;
+    margin: 12px;
+}
+
+.course-card p {
+    font-size: 13px;
+    margin: 12px;
+    color: #555;
+}
+
+.course-card span {
+    color: #b4690e;
+    font-size: 13px;
+    margin: 12px;
+}
+
+
+
+.topics {
+    background: #f7f7f7;
+    padding: 40px;
+    text-align: center;
+}
+
+.topics h2 {
+    margin-bottom: 15px;
+}
+
+.topics p {
+    margin-bottom: 20px;
+}
+
+.topics input {
+    width: 50%;
+    padding: 15px;
+    border: 1px solid #888;
+}
+
+.topics button {
+    background: #5624d0;
+    color: white;
+    border: none;
+}
+
+.topic-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.topic-list span {
+    padding: 12px 20px;
+    border: 1px solid #888;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+
+
+.footer {
+    background: #2d2f31;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.footer-container div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.footer hr {
+    border: 1px solid #555;
+    margin-bottom: 20px;
+}
+
+
+
+@media (max-width: 900px) {
+
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .navbar input {
+        flex-basis: 100%;
+        order: 1;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .banner {
+        padding: 20px;
+    }
+
+    .banner h1 {
+        font-size: 24px;
+    }
+
+    .courses {
+        padding: 20px;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .topics {
+        padding: 25px 15px;
+    }
+
+    .topics input {
+        width: 100%;
+    }
+
+    .topics button {
+        margin-top: 10px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+}
